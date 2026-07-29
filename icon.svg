@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#0C0C0C"/>
+  <g transform="translate(256 268)">
+    <text x="0" y="0" text-anchor="middle" dominant-baseline="middle"
+          font-family="Rubik, Arial, sans-serif" font-weight="900" font-size="150"
+          letter-spacing="-9" fill="#FFFFFF">
+      <tspan fill="#FFC500">W</tspan><tspan>iki</tspan>
+    </text>
+  </g>
+</svg>
